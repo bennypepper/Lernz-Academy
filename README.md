@@ -1,4 +1,4 @@
-# Lernz Academy: Ed-Tech Marketplace MVP 🎓
+# Lernz Academy: Ed-Tech Marketplace MVP 
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-Serverless-FFCA28?style=flat&logo=firebase&logoColor=black) ![SwiperJS](https://img.shields.io/badge/Swiper.js-Slider-0080FF)
 
