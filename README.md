@@ -8,7 +8,7 @@ Lernz Academy is an innovative ed-tech platform designed to bridge the gap betwe
 
 ## 🌟 About the Platform
 
-We believe that quality education should be accessible to everyone, without exception. Lernz Academy serves as a marketplace where students — from elementary school to college — can easily find and schedule private tutoring sessions.
+We believe that quality education should be accessible to everyone, without exception. Lernz Academy serves as a marketplace where students from elementary school to college can easily find and schedule private tutoring sessions.
 
 By connecting learners with competent, verified university students who have a passion for teaching, we provide high-quality tutoring at a much more affordable price point.
 
