@@ -1,36 +1,100 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 Lernz Academy (MVP)
 
-## Getting Started
+> **Disclaimer:** This project was developed as a final project for a Technopreneurship course. All branding, entities, and services mentioned are entirely fictional and serve as a proof-of-concept.
 
-First, run the development server:
+Lernz Academy is an innovative ed-tech platform designed to bridge the gap between students' learning needs and the immense potential of top-performing university students in Indonesia. This repository houses the Minimum Viable Product (MVP), migrated to a modern Next.js architecture.
+
+---
+
+## 🌟 About the Platform
+
+We believe that quality education should be accessible to everyone, without exception. Lernz Academy serves as a marketplace where students — from elementary school to college — can easily find and schedule private tutoring sessions.
+
+By connecting learners with competent, verified university students who have a passion for teaching, we provide high-quality tutoring at a much more affordable price point.
+
+### Our Vision
+
+To become the leading ed-tech platform in Indonesia that democratizes access to quality education, empowering the younger generation to reach their highest potential.
+
+### Our Mission
+
+| Pillar | Description |
+|---|---|
+| **Accessibility** | Provide flexible and affordable tutoring for all backgrounds. |
+| **Empowerment** | Empower high-achieving university students as tutors, giving them valuable teaching experience and a meaningful source of additional income. |
+| **Innovation** | Build an intuitive, secure, and user-friendly technological platform for both students and tutors. |
+
+---
+
+## 🛠️ Tech Stack & Architecture
+
+This MVP focuses on a robust, modern frontend with a scalable backend skeleton prepared for future development.
+
+| Layer | Technology |
+|---|---|
+| **Framework** | Next.js 14 (App Router) |
+| **Language** | TypeScript |
+| **Styling** | Tailwind CSS |
+| **UI Components** | Shadcn UI (Accessible, unstyled components) |
+| **Icons** | Lucide React |
+| **Authentication** | Better Auth *(skeleton)* |
+| **Database** | Neon Postgres with Drizzle ORM *(skeleton)* |
+| **Email** | Resend *(skeleton)* |
+
+---
+
+## 🎨 UI/UX Design System
+
+Moving away from generic corporate blue gradients, Lernz Academy implements a custom **"Warm Earth + Ink"** aesthetic to create an inviting, modern, and trustworthy brand identity.
+
+### Color Palette
+
+| Role | Name | Hex |
+|---|---|---|
+| Background | Warm Cream | `#FAF7F2` |
+| Primary Ink | Forest Green | `#1A4731` |
+| Accent | Golden Yellow | `#F4A90A` |
+
+### Typography
+
+- **Headings** — [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans), extrabold (800)
+- **Body** — [DM Sans](https://fonts.google.com/specimen/DM+Sans), clean and readable
+
+### Design Details
+
+- Subtle tint backgrounds for feature cards
+- Left-aligned typography for improved readability
+- Characterful outline icons to maintain a friendly academic tone
+
+---
+
+## 🚀 Getting Started
+
+To run this project locally and explore the UI components:
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/bennypepper/lernz-academy.git
+cd lernz-academy
+```
+
+**2. Install dependencies**
+
+```bash
+npm install
+```
+
+**3. Run the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📜 License
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
