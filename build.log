@@ -1,0 +1,20 @@
+
+> temp-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.1 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.3s
+  Running TypeScript ...
+Failed to type check.
+
+./src/db/index.ts:1:22
+Type error: Cannot find module '@neon-database/serverless' or its corresponding type declarations.
+
+> 1 | import { neon } from "@neon-database/serverless";
+    |                      ^
+  2 | import { drizzle } from "drizzle-orm/neon-http";
+  3 | import * as schema from "./schema";
+  4 |
+Next.js build worker exited with code: 1 and signal: null

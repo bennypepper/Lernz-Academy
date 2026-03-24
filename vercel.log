@@ -1,0 +1,69 @@
+Loading scopes…
+Searching for existing projects…
+Local settings detected in vercel.json:
+- Framework: nextjs
+Merging default Project Settings for Next.js. Previously listed overrides are prioritized.
+> Auto-detected Project Settings for Next.js
+
+Linked to sharkintheatlantis-5043s-projects/lernz-academy (created .vercel and added it to .gitignore)
+> Connecting GitHub repository: https://github.com/bennypepper/Lernz-Academy
+Error: Failed to link bennypepper/Lernz-Academy. You need to add a Login Connection to your GitHub account first. (400)
+Visit https://vercel.com/docs/accounts/create-an-account#login-methods-and-connections for more information.
+The `name` property in vercel.json is deprecated (https://vercel.link/name-prop)
+Deploying sharkintheatlantis-5043s-projects/lernz-academy
+Uploading [--------------------] (0.0B/27.5MB)
+Uploading [=====---------------] (6.9MB/27.5MB)
+Uploading [==========----------] (13.8MB/27.5MB)
+Uploading [===============-----] (20.7MB/27.5MB)
+Uploading [====================] (27.5MB/27.5MB)
+Inspect: https://vercel.com/sharkintheatlantis-5043s-projects/lernz-academy/4nsxH4XKauQZTwCVhNkqj8JSGxoG [16s]
+Production: https://lernz-academy-1rzgu49w7-sharkintheatlantis-5043s-projects.vercel.app [16s]
+Building...
+Building...
+Building: Running build in Washington, D.C., USA (East) – iad1
+Building: Build machine configuration: 2 cores, 8 GB
+Building: Retrieving list of deployment files...
+Building: Previous build caches not available.
+Building: Downloading 80 deployment files...
+Building: Running "vercel build"
+Building: Vercel CLI 50.35.0
+Building: Installing dependencies...
+Building: npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+Building: added 664 packages in 17s
+Building: 237 packages are looking for funding
+Building: run `npm fund` for details
+Building: Detected Next.js version: 16.2.1
+Building: Running "npm run build"
+Building: > temp-app@0.1.0 build
+Building: > next build
+Building: Attention: Next.js now collects completely anonymous telemetry regarding usage.
+Building: This information is used to shape Next.js' roadmap and prioritize features.
+Building: You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+Building: https://nextjs.org/telemetry
+Building: ▲ Next.js 16.2.1 (Turbopack)
+Building: Creating an optimized production build ...
+Building: ✓ Compiled successfully in 6.6s
+Building: Running TypeScript ...
+Building: Finished TypeScript in 4.9s ...
+Building: Collecting page data using 1 worker ...
+Building: Generating static pages using 1 worker (0/4) ...
+Building: Generating static pages using 1 worker (1/4)
+Building: Generating static pages using 1 worker (2/4)
+Building: Generating static pages using 1 worker (3/4)
+Building: ✓ Generating static pages using 1 worker (4/4) in 188ms
+Building: Finalizing page optimization ...
+Building: Running onBuildComplete from Vercel
+Building: Route (app)
+Building: ┌ ○ /
+Building: └ ○ /_not-found
+Building: ○  (Static)  prerendered as static content
+Building: Build Completed in /vercel/output [31s]
+Building: Deploying outputs...
+[2K[1A[2K[GProduction: https://lernz-academy-1rzgu49w7-sharkintheatlantis-5043s-projects.vercel.app [59s]
+Completing...
+Aliased: https://lernz-academy.vercel.app [59s]
+
+Common next commands:
+- `vercel inspect lernz-academy-1rzgu49w7-sharkintheatlantis-5043s-projects.vercel.app --logs`
+- `vercel redeploy lernz-academy-1rzgu49w7-sharkintheatlantis-5043s-projects.vercel.app`
+https://lernz-academy-1rzgu49w7-sharkintheatlantis-5043s-projects.vercel.app
