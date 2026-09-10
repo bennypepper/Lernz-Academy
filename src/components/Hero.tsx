@@ -140,6 +140,7 @@ export default function Hero() {
                     src="/assets/media/tutoring_session_1.jpg"
                     alt="Sesi Bimbingan Siswa Indonesia"
                     fill
+                    sizes="48px"
                     className="object-cover"
                   />
                 </div>
