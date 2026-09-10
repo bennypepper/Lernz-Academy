@@ -31,12 +31,28 @@ export default function Tutors() {
   }, []);
 
   useEffect(() => {
-    fetch("/api/auth/me")
-      .then((res) => res.json())
-      .then((data) => {
-        if (data.user) setCurrentUser(data.user);
-      })
-      .catch(() => {});
+    const fetchMe = () => {
+      fetch("/api/auth/me")
+        .then((res) => res.json())
+        .then((data) => {
+          if (data?.user) setCurrentUser(data.user);
+          else setCurrentUser(null);
+        })
+        .catch(() => {});
+    };
+
+    fetchMe();
+
+    const handleAuthChanged = (e: any) => {
+      if (e.detail) {
+        setCurrentUser(e.detail);
+      } else {
+        fetchMe();
+      }
+    };
+
+    window.addEventListener("lernz-auth-changed", handleAuthChanged);
+    return () => window.removeEventListener("lernz-auth-changed", handleAuthChanged);
   }, []);
 
   const filteredTutors = useMemo(() => {
@@ -59,9 +75,18 @@ export default function Tutors() {
     setIsProfileModalOpen(true);
   };
 
-  const startBooking = (tutor: Tutor) => {
+  const startBooking = async (tutor: Tutor) => {
     setSelectedTutor(tutor);
     setIsProfileModalOpen(false);
+    try {
+      const res = await fetch("/api/auth/me");
+      const data = await res.json();
+      if (data?.user) {
+        setCurrentUser(data.user);
+      }
+    } catch {
+      // ignore network errors and continue with existing state
+    }
     setIsBookingModalOpen(true);
   };
 

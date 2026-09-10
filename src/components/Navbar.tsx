@@ -44,6 +44,9 @@ export default function Navbar() {
     try {
       await fetch("/api/auth/logout", { method: "POST" });
       setCurrentUser(null);
+      if (typeof window !== "undefined") {
+        window.dispatchEvent(new CustomEvent("lernz-auth-changed", { detail: null }));
+      }
       router.refresh();
     } catch (err) {
       console.error(err);
@@ -76,6 +79,9 @@ export default function Navbar() {
       setCurrentUser(data.user);
       setShowAuth(false);
       resetForm();
+      if (typeof window !== "undefined") {
+        window.dispatchEvent(new CustomEvent("lernz-auth-changed", { detail: data.user }));
+      }
       router.refresh();
     } catch (err: any) {
       setAuthError(err.message);
@@ -110,11 +116,11 @@ export default function Navbar() {
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group py-1">
             <Image
-              src="/assets/icons/Lernz-Logo-trimmed.png"
+              src="/assets/icons/Lernz-Mark-trimmed.png"
               alt="Lernz Academy Logo"
-              width={80}
-              height={80}
-              className="h-12 w-auto brightness-0 invert transition-transform group-hover:scale-105"
+              width={50}
+              height={50}
+              className="h-10 w-auto brightness-0 invert transition-transform group-hover:scale-105"
               priority
             />
             <div className="flex flex-col">

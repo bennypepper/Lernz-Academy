@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Tutor } from "@/lib/tutors-data";
 import { X, Calendar, Clock, BookOpen, AlertCircle, CheckCircle, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -29,6 +29,33 @@ export default function BookingModal({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [successBooking, setSuccessBooking] = useState<any | null>(null);
+  const [sessionUser, setSessionUser] = useState<any | null>(null);
+
+  useEffect(() => {
+    if (isOpen) {
+      fetch("/api/auth/me")
+        .then((res) => res.json())
+        .then((data) => {
+          if (data?.user) {
+            setSessionUser(data.user);
+          } else {
+            setSessionUser(null);
+          }
+        })
+        .catch(() => {});
+    }
+  }, [isOpen]);
+
+  useEffect(() => {
+    const handleAuthChange = (e: any) => {
+      setSessionUser(e.detail || null);
+    };
+    window.addEventListener("lernz-auth-changed", handleAuthChange);
+    return () => window.removeEventListener("lernz-auth-changed", handleAuthChange);
+  }, []);
+
+  const effectiveLoggedIn = Boolean(sessionUser || isLoggedIn);
+  const effectiveRole = sessionUser?.role || userRole;
 
   if (!isOpen || !tutor) return null;
 
@@ -38,12 +65,29 @@ export default function BookingModal({
     e.preventDefault();
     setErrorMessage(null);
 
-    if (!isLoggedIn) {
+    let isUserAuth = effectiveLoggedIn;
+    let currentRole = effectiveRole;
+
+    if (!isUserAuth) {
+      try {
+        const res = await fetch("/api/auth/me");
+        const data = await res.json();
+        if (data?.user) {
+          setSessionUser(data.user);
+          isUserAuth = true;
+          currentRole = data.user.role;
+        }
+      } catch {
+        // ignore
+      }
+    }
+
+    if (!isUserAuth) {
       onOpenAuth();
       return;
     }
 
-    if (userRole === "tutor") {
+    if (currentRole === "tutor") {
       setErrorMessage("Akun dengan peran Tutor tidak dapat memesan kelas. Silakan gunakan akun Siswa.");
       return;
     }
@@ -167,7 +211,7 @@ export default function BookingModal({
               </div>
             )}
 
-            {!isLoggedIn && (
+            {!effectiveLoggedIn && (
               <div className="mb-5 p-4 bg-accent/15 border border-accent/30 rounded-2xl text-xs text-foreground/80 flex items-center justify-between gap-3">
                 <span>Anda belum masuk. Masuk atau buat akun siswa untuk memesan.</span>
                 <button

@@ -10,11 +10,11 @@ export default function Footer() {
           <div className="md:col-span-2">
             <Link href="/" className="inline-flex items-center gap-3.5 mb-5 group">
               <Image
-                src="/assets/icons/Lernz-Logo-trimmed.png"
+                src="/assets/icons/Lernz-Mark-trimmed.png"
                 alt="Lernz Academy Logo"
-                width={90}
-                height={90}
-                className="h-16 w-auto brightness-0 invert transition-transform group-hover:scale-105"
+                width={70}
+                height={70}
+                className="h-12 w-auto brightness-0 invert transition-transform group-hover:scale-105"
               />
               <div className="flex flex-col">
                 <span className="font-heading font-black text-2xl tracking-tight text-white leading-none">
