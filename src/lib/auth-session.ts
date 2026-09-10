@@ -5,14 +5,7 @@ import { dataService, User } from "./store";
 const SESSION_COOKIE_NAME = "lernz_session";
 const SECRET_KEY = process.env.SESSION_SECRET || "lernz_academy_secure_session_key_2026";
 
-export function hashPassword(password: string): string {
-  return crypto.scryptSync(password, "lernz_academy_salt", 32).toString("hex");
-}
-
-export function verifyPassword(password: string, hash: string): boolean {
-  const incomingHash = hashPassword(password);
-  return crypto.timingSafeEqual(Buffer.from(incomingHash), Buffer.from(hash));
-}
+export { hashPassword, verifyPassword } from "./password";
 
 export function signToken(payload: object): string {
   const header = Buffer.from(JSON.stringify({ alg: "HS256", typ: "JWT" })).toString("base64url");
@@ -50,7 +43,7 @@ export async function createSession(user: User) {
     exp: Date.now() + 7 * 24 * 60 * 60 * 1000 // 7 days
   });
 
-  const isSecure = process.env.COOKIE_SECURE === "true";
+  const isSecure = process.env.NODE_ENV === "production" || process.env.COOKIE_SECURE === "true";
 
   cookieStore.set(SESSION_COOKIE_NAME, token, {
     httpOnly: true,

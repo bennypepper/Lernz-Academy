@@ -1,5 +1,6 @@
 import { initialTutors, Tutor } from "./tutors-data";
 import crypto from "crypto";
+import { hashPassword } from "./password";
 
 export interface User {
   id: string;
@@ -37,10 +38,6 @@ interface GlobalStore {
 declare global {
   // eslint-disable-next-line no-var
   var __LERNZ_STORE__: GlobalStore | undefined;
-}
-
-function hashPassword(password: string): string {
-  return crypto.scryptSync(password, "lernz_academy_salt", 32).toString("hex");
 }
 
 function initStore(): GlobalStore {
