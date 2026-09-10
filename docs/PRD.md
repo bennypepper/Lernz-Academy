@@ -43,14 +43,14 @@ Lernz Academy menghadirkan solusi berupa marketplace bimbingan belajar terverifi
 - **Hero Section Dinamis:**
   - Headline proposisi nilai akademis dengan ornamen visual khas Lernz.
   - Bilah pencarian instan (*real-time search bar*) dengan auto-suggest mata pelajaran dan universitas.
-  - Integrasi visual mockup perangkat seluler (`lernzmockupphone.png`) dan pemicu modal cuplikan video bimbingan belajar (`withkaksarah.mp4`, `matematikalearning.mp4`).
+  - Integrasi visual mockup perangkat seluler (`lernzmockupphone.png`) dan dokumentasi fotografi sesi belajar interaktif.
 - **Katalog 30 Tutor Terverifikasi:**
   - Bilah filter kategori interaktif: `Semua`, `SD`, `SMP`, `SMA`, `Kuliah`.
-  - Kartu profil tutor lengkap dengan foto potret asli, nama, logo universitas, jurusan, badge jenjang, rating bintang, spesialisasi materi, tarif per jam, dan tombol "Lihat Profil".
+  - Kartu profil tutor lengkap dengan foto potret asli berorientasi portrait, nama, universitas, jurusan, badge jenjang, rating bintang, spesialisasi materi, tarif per jam, dan tombol "Lihat Profil".
 - **Modal Detail Profil Tutor:**
   - Bio lengkap tutor, rekam jejak universitas, metode pengajaran, ulasan siswa, dan tombol "Pesan Kelas Sekarang".
 - **Fitur Unggulan (Why Choose Us):** Tiga kartu pilar utama (Harga Terjangkau, Tutor Terseleksi, Jadwal Fleksibel) dengan ikon ramah dan latar kontras lembut.
-- **Tentang Kami (About Us):** Penjelasan visi-misi platform dilengkapi fotografi siswa belajar asli (`studentlearning1.jpg`, `studentlearning2.jpg`).
+- **Tentang Kami (About Us):** Penjelasan visi-misi platform dilengkapi fotografi siswa belajar asli Indonesia (`tutoring_session_1.jpg`, `tutoring_session_2.jpg`).
 - **Testimoni Nyata:** Kutipan ulasan siswa kelas 12 dan persiapan perguruan tinggi dengan kartu kutipan interaktif.
 - **Footer Komprehensif:** Tautan navigasi, informasi legal/akademis, dan keterangan hak cipta.
 

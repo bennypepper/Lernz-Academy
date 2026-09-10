@@ -108,15 +108,23 @@ export default function Navbar() {
     <>
       <header className="sticky top-0 z-50 w-full bg-[#143B29] text-white border-b border-white/10 shadow-md">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-3 group py-1">
             <Image
-              src="/assets/icons/Lernz-Logo.png"
-              alt="Lernz Academy"
-              width={160}
-              height={50}
-              className="h-11 w-auto brightness-0 invert"
+              src="/assets/icons/Lernz-Logo-trimmed.png"
+              alt="Lernz Academy Logo"
+              width={80}
+              height={80}
+              className="h-12 w-auto brightness-0 invert transition-transform group-hover:scale-105"
               priority
             />
+            <div className="flex flex-col">
+              <span className="font-heading font-black text-2xl tracking-tight text-white leading-none">
+                Lernz<span className="text-accent">.</span>
+              </span>
+              <span className="text-[10px] font-bold text-white/70 tracking-widest uppercase mt-0.5">
+                Academy
+              </span>
+            </div>
           </Link>
 
           <nav className="hidden md:flex gap-8 items-center font-heading font-medium text-white/85 text-[15px]">

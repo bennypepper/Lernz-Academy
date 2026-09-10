@@ -4,16 +4,10 @@ import { useState } from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Search, Play, GraduationCap, ShieldCheck } from "lucide-react";
-import VideoModal from "./VideoModal";
+import { Search, GraduationCap, ShieldCheck, CheckCircle2 } from "lucide-react";
 
 export default function Hero() {
   const [searchQuery, setSearchQuery] = useState("");
-  const [isVideoOpen, setIsVideoOpen] = useState(false);
-  const [activeVideo, setActiveVideo] = useState({
-    src: "/assets/media/withkaksarah.mp4",
-    title: "Bimbingan Belajar Bersama Kak Sarah (UI)",
-  });
 
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -22,11 +16,6 @@ export default function Hero() {
       tutorSection.scrollIntoView({ behavior: "smooth" });
     }
     window.dispatchEvent(new CustomEvent("lernz-search", { detail: searchQuery }));
-  };
-
-  const openVideoDemo = (src: string, title: string) => {
-    setActiveVideo({ src, title });
-    setIsVideoOpen(true);
   };
 
   return (
@@ -94,28 +83,19 @@ export default function Hero() {
               </div>
             </form>
 
-            <div className="flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                onClick={() => openVideoDemo("/assets/media/withkaksarah.mp4", "Sesi Biologi SMA bersama Kak Sarah (UI)")}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-card border border-border hover:bg-accent/10 hover:border-accent/40 text-foreground text-xs font-semibold transition cursor-pointer shadow-xs"
-              >
-                <div className="w-6 h-6 rounded-full bg-accent text-accent-foreground flex items-center justify-center">
-                  <Play className="w-3 h-3 fill-current ml-0.5" />
-                </div>
-                <span>Tonton Cuplikan Belajar (Kak Sarah)</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => openVideoDemo("/assets/media/matematikalearning.mp4", "Sesi Matematika Interaktif")}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-card border border-border hover:bg-primary/10 hover:border-primary/40 text-foreground text-xs font-semibold transition cursor-pointer shadow-xs"
-              >
-                <div className="w-6 h-6 rounded-full bg-primary text-primary-foreground flex items-center justify-center">
-                  <Play className="w-3 h-3 fill-current ml-0.5" />
-                </div>
-                <span>Simulasi Matematika</span>
-              </button>
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-card border border-border/80 text-foreground text-xs font-semibold shadow-xs">
+                <CheckCircle2 className="w-4 h-4 text-primary" />
+                <span>Bimbingan 1-on-1 Privat</span>
+              </div>
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-card border border-border/80 text-foreground text-xs font-semibold shadow-xs">
+                <CheckCircle2 className="w-4 h-4 text-accent" />
+                <span>30 Mahasiswa Berprestasi</span>
+              </div>
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-card border border-border/80 text-foreground text-xs font-semibold shadow-xs">
+                <CheckCircle2 className="w-4 h-4 text-primary" />
+                <span>Jadwal Belajar Fleksibel</span>
+              </div>
             </div>
           </div>
 
@@ -153,18 +133,26 @@ export default function Hero() {
                   <span className="text-sm font-extrabold text-foreground">100% Terverifikasi</span>
                 </div>
               </div>
+
+              <div className="absolute -bottom-6 -right-6 hidden sm:flex bg-card/95 backdrop-blur-xs border border-border p-2.5 rounded-2xl shadow-xl items-center gap-3 max-w-[210px]">
+                <div className="relative w-12 h-12 rounded-xl overflow-hidden flex-shrink-0 border border-border">
+                  <Image
+                    src="/assets/media/tutoring_session_1.jpg"
+                    alt="Sesi Bimbingan Siswa Indonesia"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div>
+                  <span className="text-[11px] font-bold text-foreground block leading-tight">Sesi Interaktif</span>
+                  <span className="text-[10px] text-muted-foreground">Tatap Muka & Daring</span>
+                </div>
+              </div>
             </div>
           </div>
 
         </div>
       </div>
-
-      <VideoModal
-        isOpen={isVideoOpen}
-        onClose={() => setIsVideoOpen(false)}
-        videoSrc={activeVideo.src}
-        title={activeVideo.title}
-      />
     </section>
   );
 }

@@ -151,7 +151,7 @@ export default function Tutors() {
                 key={tutor.id}
                 className="border-border/60 shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden bg-card flex flex-col group rounded-2xl"
               >
-                <div className="relative aspect-4/3 w-full overflow-hidden bg-muted/40">
+                <div className="relative aspect-[3/4] w-full overflow-hidden bg-muted/40">
                   <Image
                     src={tutor.foto}
                     alt={`Foto ${tutor.nama}`}
@@ -234,7 +234,7 @@ export default function Tutors() {
               <X className="w-5 h-5" />
             </button>
 
-            <div className="relative w-full md:w-2/5 h-64 md:h-auto bg-muted">
+            <div className="relative w-full md:w-5/12 aspect-[3/4] md:aspect-auto min-h-[360px] bg-muted">
               <Image
                 src={selectedTutor.foto}
                 alt={`Foto ${selectedTutor.nama}`}

@@ -18,8 +18,8 @@ export default function About() {
           <div className="grid grid-cols-2 gap-4">
             <div className="relative aspect-4/5 rounded-3xl overflow-hidden shadow-lg border border-border/60">
               <Image
-                src="/assets/media/studentlearning1.jpg"
-                alt="Suasana Belajar Siswa Lernz Academy"
+                src="/assets/media/tutoring_session_1.jpg"
+                alt="Sesi Bimbingan Siswa SMA dan Mahasiswa Berprestasi"
                 fill
                 sizes="(max-width: 1024px) 50vw, 25vw"
                 className="object-cover"
@@ -27,8 +27,8 @@ export default function About() {
             </div>
             <div className="relative aspect-4/5 rounded-3xl overflow-hidden shadow-lg border border-border/60 mt-8">
               <Image
-                src="/assets/media/studentlearning2.jpg"
-                alt="Bimbingan Belajar Bersama Tutor"
+                src="/assets/media/tutoring_session_2.jpg"
+                alt="Bimbingan Sains Bersama Mahasiswi Universitas Terkemuka"
                 fill
                 sizes="(max-width: 1024px) 50vw, 25vw"
                 className="object-cover"

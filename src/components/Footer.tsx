@@ -8,20 +8,28 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
           
           <div className="md:col-span-2">
-            <Link href="/" className="inline-block mb-4">
+            <Link href="/" className="inline-flex items-center gap-3.5 mb-5 group">
               <Image
-                src="/assets/icons/Lernz-Logo.png"
-                alt="Lernz Academy"
-                width={160}
-                height={50}
-                className="h-10 w-auto brightness-0 invert"
+                src="/assets/icons/Lernz-Logo-trimmed.png"
+                alt="Lernz Academy Logo"
+                width={90}
+                height={90}
+                className="h-16 w-auto brightness-0 invert transition-transform group-hover:scale-105"
               />
+              <div className="flex flex-col">
+                <span className="font-heading font-black text-2xl tracking-tight text-white leading-none">
+                  Lernz<span className="text-accent">.</span>
+                </span>
+                <span className="text-xs font-bold text-white/70 tracking-widest uppercase mt-1">
+                  Academy
+                </span>
+              </div>
             </Link>
-            <p className="text-white/70 text-sm leading-relaxed max-w-md mb-4">
+            <p className="text-white/75 text-sm leading-relaxed max-w-md mb-4">
               Platform bimbingan belajar terpercaya yang menghubungkan pelajar dengan mahasiswa berprestasi dari kampus terkemuka di Indonesia.
             </p>
             <p className="text-white/50 text-xs leading-relaxed">
-              Catatan: Proyek ini dikembangkan sebagai prototype platform bimbingan belajar peer-to-peer (Technopreneurship MVP).
+              Catatan Prototype: Proyek ini dikembangkan sebagai prototipe platform bimbingan belajar peer-to-peer (Technopreneurship). Seluruh elemen visual, foto dokumentasi, profil pengajar, serta data tutor yang ditampilkan merupakan materi fiktif yang digunakan semata-mata untuk keperluan demonstrasi konsep.
             </p>
           </div>
 
@@ -69,7 +77,6 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-white/60 gap-4">
           <p>© 2026 Lernz Academy. Hak cipta dilindungi.</p>
-          <p>Didesain dengan palet Warm Earth + Ink</p>
         </div>
       </div>
     </footer>
