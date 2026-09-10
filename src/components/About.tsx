@@ -1,37 +1,74 @@
+import Image from "next/image";
+import { CheckCircle } from "lucide-react";
+
 export default function About() {
   return (
-    <section id="tentang-kami" className="py-24 bg-card">
-      <div className="container mx-auto px-6">
+    <section id="tentang-kami" className="py-24 bg-card border-t border-border/40">
+      <div className="container mx-auto px-6 max-w-6xl">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-4xl font-heading font-extrabold text-foreground">Tentang Lernz Academy</h2>
-          <p className="mt-4 text-lg text-muted-foreground">Kami percaya pendidikan berkualitas harus bisa diakses oleh semua orang, tanpa terkecuali.</p>
+          <h2 className="text-3xl md:text-4xl font-heading font-extrabold text-foreground">
+            Tentang Lernz Academy
+          </h2>
+          <p className="mt-4 text-base sm:text-lg text-muted-foreground">
+            Kami percaya pendidikan berkualitas harus bisa diakses oleh semua orang, tanpa terkecuali.
+          </p>
         </div>
-        
-        <div className="max-w-4xl mx-auto bg-background p-10 md:p-14 rounded-[2rem] shadow-lg shadow-primary/5 border border-border/50">
-          <h3 className="text-2xl font-heading font-bold text-primary mb-4">Platform Kami</h3>
-          <p className="text-foreground/80 leading-relaxed mb-10 text-lg">
-            Lernz Academy adalah platform ed-tech inovatif yang menjembatani kesenjangan antara kebutuhan
-            belajar siswa dengan potensi besar yang dimiliki oleh para mahasiswa berprestasi di Indonesia.
-            Kami menyediakan sebuah marketplace di mana siswa dari tingkat SD hingga mahasiswa dapat dengan
-            mudah menemukan dan menjadwalkan sesi bimbingan belajar privat dengan tutor mahasiswa yang
-            kompeten, terverifikasi, dan memiliki semangat mengajar yang tinggi—semuanya dengan harga yang
-            jauh lebih terjangkau.
-          </p>
 
-          <h3 className="text-2xl font-heading font-bold text-primary mb-4">Visi Kami</h3>
-          <p className="text-foreground/80 leading-relaxed mb-10 text-lg">
-            Menjadi platform ed-tech terdepan di Indonesia yang mendemokratisasi akses terhadap
-            pendidikan berkualitas, memberdayakan generasi muda untuk meraih potensi terbaik mereka.
-          </p>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+          <div className="grid grid-cols-2 gap-4">
+            <div className="relative aspect-4/5 rounded-3xl overflow-hidden shadow-lg border border-border/60">
+              <Image
+                src="/assets/media/studentlearning1.jpg"
+                alt="Suasana Belajar Siswa Lernz Academy"
+                fill
+                sizes="(max-width: 1024px) 50vw, 25vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="relative aspect-4/5 rounded-3xl overflow-hidden shadow-lg border border-border/60 mt-8">
+              <Image
+                src="/assets/media/studentlearning2.jpg"
+                alt="Bimbingan Belajar Bersama Tutor"
+                fill
+                sizes="(max-width: 1024px) 50vw, 25vw"
+                className="object-cover"
+              />
+            </div>
+          </div>
 
-          <h3 className="text-2xl font-heading font-bold text-primary mb-4">Misi Kami</h3>
-          <ul className="space-y-4 text-foreground/80 list-disc list-inside leading-relaxed marker:text-accent font-medium">
-            <li>Menyediakan bimbingan belajar yang fleksibel dan terjangkau untuk semua kalangan.</li>
-            <li>Memberdayakan mahasiswa berprestasi sebagai tutor, memberikan mereka pengalaman mengajar dan sumber penghasilan tambahan yang berarti.</li>
-            <li>Membangun platform teknologi yang intuitif, aman, dan mudah digunakan bagi siswa maupun tutor.</li>
-          </ul>
+          <div className="flex flex-col">
+            <h3 className="text-2xl sm:text-3xl font-heading font-extrabold text-primary mb-4">
+              Mendemokratisasi Akses Pendidikan Berkualitas
+            </h3>
+            <p className="text-foreground/80 leading-relaxed mb-6 text-base">
+              Lernz Academy adalah platform ed-tech inovatif yang menjembatani kebutuhan belajar siswa dengan potensi besar para mahasiswa berprestasi di Indonesia. Kami menghadirkan marketplace bimbingan belajar privat yang terverifikasi, personal, dan ramah kantong.
+            </p>
+
+            <div className="space-y-4">
+              <div className="flex items-start gap-3">
+                <CheckCircle className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+                <p className="text-sm text-foreground/85 leading-relaxed">
+                  <strong>Aksesibel & Fleksibel:</strong> Belajar privat berkualitas tanpa beban biaya les konvensional yang mahal.
+                </p>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <CheckCircle className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+                <p className="text-sm text-foreground/85 leading-relaxed">
+                  <strong>Pemberdayaan Mahasiswa:</strong> Memberikan wadah bagi mahasiswa berprestasi untuk mengasah kepemimpinan mengajar dan memperoleh penghasilan mandiri.
+                </p>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <CheckCircle className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+                <p className="text-sm text-foreground/85 leading-relaxed">
+                  <strong>Teruji & Aman:</strong> Seluruh profil pengajar diverifikasi dari universitas terkemuka dengan alur koordinasi terstruktur.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-  )
+  );
 }
